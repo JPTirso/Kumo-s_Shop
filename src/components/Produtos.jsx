@@ -12,7 +12,7 @@
 //       </div>
 // }
 
-function Produtos({ produtosP }) {
+function Produtos({ produtosP, onAddItemClickP }) {
   return (
     <div className="min-h-screen bg-gradient-to-br from-slate-50 via-slate-100 to-slate-200 py-12 px-4 sm:px-6 lg:px-8">
       <div className="max-w-7xl mx-auto">
@@ -36,7 +36,10 @@ function Produtos({ produtosP }) {
                   </div>
                 </div>
                 <div className="space-y-3 sm:space-y-0 sm:space-x-3 sm:flex">
-                  <button className="flex-1 bg-gradient-to-r from-slate-700 via-slate-800 to-slate-900 text-white font-semibold py-3 px-6 rounded-2xl shadow-lg hover:shadow-xl hover:from-slate-800 hover:to-slate-950 focus:outline-none focus:ring-4 focus:ring-slate-300 transition-all duration-300 text-base hover:-translate-y-0.5">
+                  <button
+                    onClick={() => onAddItemClickP(produto.id)}
+                    className="flex-1 bg-gradient-to-r from-slate-700 via-slate-800 to-slate-900 text-white font-semibold py-3 px-6 rounded-2xl shadow-lg hover:shadow-xl hover:from-slate-800 hover:to-slate-950 focus:outline-none focus:ring-4 focus:ring-slate-300 transition-all duration-300 text-base hover:-translate-y-0.5"
+                  >
                     🛒 Carrinho
                   </button>
                   <button className="flex-1 bg-white/80 border-2 border-slate-300 text-slate-700 font-semibold py-3 px-6 rounded-2xl hover:bg-slate-50 hover:border-slate-400 hover:text-slate-900 focus:outline-none focus:ring-4 focus:ring-slate-200 transition-all duration-300 text-base shadow-md hover:shadow-lg">
@@ -44,7 +47,7 @@ function Produtos({ produtosP }) {
                   </button>
                 </div>
               </div>
-              <div className="absolute inset-0 bg-gradient-to-r from-transparent via-white/20 to-transparent -skew-x-12 transform -rotate-2 scale-x-150 origin-center opacity-0 group-hover:opacity-100 group-hover:scale-100 transition-all duration-500" />
+              <div className="absolute inset-0 pointer-events-none z-0 bg-gradient-to-r from-transparent via-white/20 to-transparent -skew-x-12 transform -rotate-2 scale-x-150 origin-center opacity-0 group-hover:opacity-100 group-hover:scale-100 transition-all duration-500" />
             </article>
           ))}
         </div>
