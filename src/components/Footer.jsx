@@ -3,6 +3,7 @@
 //      <h6>&copy; Copyright 2025</h6>
 // </footer>
 // }
+import { Link } from "react-router";
 
 function Footer() {
   return (
@@ -12,11 +13,11 @@ function Footer() {
           <div className="space-y-4">
             <div className="flex items-center space-x-3">
               <div className="w-12 h-12 bg-gradient-to-br from-slate-400 to-slate-500 rounded-2xl flex items-center justify-center">
-                <span className="text-white font-bold text-xl">⚽</span>
+                <span className="text-white font-bold text-xl">☁️</span>
               </div>
               <div>
                 <h3 className="text-xl font-bold bg-gradient-to-r from-slate-300 to-white bg-clip-text text-transparent">
-                  Loja Slate
+                  Kumos's Shop
                 </h3>
               </div>
             </div>
@@ -30,36 +31,36 @@ function Footer() {
             </h4>
             <ul className="space-y-3">
               <li>
-                <a
-                  href="#"
+                <Link
+                  to="/"
                   className="text-slate-400 hover:text-white transition-colors duration-200 block py-1"
                 >
                   Produtos
-                </a>
+                </Link>
               </li>
               <li>
-                <a
-                  href="#"
+                <Link
+                  to="/"
                   className="text-slate-400 hover:text-white transition-colors duration-200 block py-1"
                 >
                   Sobre Nós
-                </a>
+                </Link>
               </li>
               <li>
-                <a
-                  href="#"
+                <Link
+                  to="/"
                   className="text-slate-400 hover:text-white transition-colors duration-200 block py-1"
                 >
                   Contato
-                </a>
+                </Link>
               </li>
               <li>
-                <a
-                  href="#"
+                <Link
+                  to="/"
                   className="text-slate-400 hover:text-white transition-colors duration-200 block py-1"
                 >
                   Política
-                </a>
+                </Link>
               </li>
             </ul>
           </div>
@@ -68,7 +69,7 @@ function Footer() {
               Contato
             </h4>
             <div className="space-y-3 text-slate-400">
-              <p>📧 contato@lojaslate.com</p>
+              <p>📧 kumos@gmail.com</p>
               <p>📱 (11) 99999-9999</p>
               <p>📍 Rua Slate, 123 - SP</p>
             </div>
@@ -76,7 +77,7 @@ function Footer() {
         </div>
         <div className="border-t border-slate-700/50 mt-12 pt-8 text-center">
           <p className="text-slate-500 text-sm">
-            © 2024 Loja Slate. Todos os direitos reservados.
+            © 2024 Kumos's Shop. Todos os direitos reservados.
           </p>
         </div>
       </div>

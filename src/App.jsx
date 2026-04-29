@@ -4,7 +4,7 @@ import Header from "./components/Header";
 import Footer from "./components/Footer";
 
 function App() {
-  const [produtosV, setProdutosV] = useState(() => {
+  const [produtosV] = useState(() => {
     const data = localStorage.getItem("produtos");
     return data
       ? JSON.parse(data)
@@ -30,10 +30,13 @@ function App() {
   }, [produtosV, produtosCarrinhoV]);
 
   function onAddItemClick(idproduto_clicked) {
+    if (produtosCarrinhoV.find((idcarrinho) => idcarrinho.id == idproduto_clicked)){
+     return alert("Produto ja adicionado")
+    }
     const produtoCarrinho = produtosV.find(
       (produto) => produto.id == idproduto_clicked,
     );
-    setProdutosCarrinhoV([...produtosCarrinhoV, produtoCarrinho]);
+     setProdutosCarrinhoV([...produtosCarrinhoV, produtoCarrinho]);
   }
   return (
     <div className="min-h-screen bg-gradient-to-br from-slate-50 via-slate-100 to-slate-200 antialiased">
